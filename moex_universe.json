@@ -1,0 +1,1769 @@
+{
+  "timestamp": 1790188468.93144,
+  "shares": [
+    {
+      "ticker": "VLHZ",
+      "name": "Владимирский хим завод",
+      "figi": "BBG000PTLZD3",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "KBSB",
+      "name": "ТНС энерго Кубань",
+      "figi": "BBG000BSCKB5",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "RZSB",
+      "name": "Рязанская энергетическая сбытовая компания",
+      "figi": "BBG000FJ81J0",
+      "lot_size": 100,
+      "evening_flag": false
+    },
+    {
+      "ticker": "KCHEP",
+      "name": "Камчатскэнерго - привилегированные акции",
+      "figi": "BBG000J5X8M9",
+      "lot_size": 10000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "VSMO",
+      "name": "ВСМПО-АВИСМА",
+      "figi": "BBG004S68CV8",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "UNAC",
+      "name": "Объединенная авиастроительная корпорация",
+      "figi": "BBG000Q7ZZY2",
+      "lot_size": 1000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "CNRU",
+      "name": "Циан",
+      "figi": "TCS00A10ANA1",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "TASB",
+      "name": "Тамбовская энергосбытовая компания",
+      "figi": "BBG000MD2ST1",
+      "lot_size": 1000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "VKCO",
+      "name": "ВК",
+      "figi": "TCS00A106YF0",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "BISVP",
+      "name": "Башинформсвязь - Акции привилегированные",
+      "figi": "BBG000KGXMN1",
+      "lot_size": 100,
+      "evening_flag": false
+    },
+    {
+      "ticker": "MGNT",
+      "name": "Магнит",
+      "figi": "BBG004RVFCY3",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "KZOSP",
+      "name": "Казаньоргсинтез - акции привилегированные",
+      "figi": "BBG0029SG1C1",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "WUSH",
+      "name": "Whoosh",
+      "figi": "TCS00A105EX7",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "UGLD",
+      "name": "Южуралзолото ГК",
+      "figi": "TCS00A0JPP37",
+      "lot_size": 1000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "MFGS",
+      "name": "Славнефть-Мегионнефтегаз",
+      "figi": "BBG000NLK3N3",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "SELG",
+      "name": "Селигдар",
+      "figi": "BBG002458LF8",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "RUSI",
+      "name": "РУСС-ИНВЕСТ",
+      "figi": "BBG0028Z77G9",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "DZRDP",
+      "name": "Донской завод радиодеталей - привилегированные акции",
+      "figi": "BBG001CPLZX1",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "PRFN",
+      "name": "ЧЗПСН-Профнастил",
+      "figi": "TCS00A0JNXF9",
+      "lot_size": 100,
+      "evening_flag": false
+    },
+    {
+      "ticker": "CARM",
+      "name": "КарМани",
+      "figi": "TCS00A105NV2",
+      "lot_size": 100,
+      "evening_flag": false
+    },
+    {
+      "ticker": "RUAL",
+      "name": "РУСАЛ",
+      "figi": "BBG008F2T3T2",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "NKHP",
+      "name": "НКХП",
+      "figi": "BBG00BGKYH17",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "VGSB",
+      "name": "Волгоградэнергосбыт",
+      "figi": "BBG000FJ6LN3",
+      "lot_size": 1000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "ALRS",
+      "name": "АЛРОСА",
+      "figi": "BBG004S68B31",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "DIAS",
+      "name": "Диасофт",
+      "figi": "TCS00A107ER5",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "TATN",
+      "name": "Татнефть",
+      "figi": "BBG004RVFFC0",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "DIOD",
+      "name": "ДИОД",
+      "figi": "BBG000R0L782",
+      "lot_size": 100,
+      "evening_flag": false
+    },
+    {
+      "ticker": "HIMCP",
+      "name": "Химпром ап",
+      "figi": "TCS009099006",
+      "lot_size": 100,
+      "evening_flag": false
+    },
+    {
+      "ticker": "KMEZ",
+      "name": "Ковровский механический завод",
+      "figi": "BBG000Q136G4",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "ZILL",
+      "name": "ЗИЛ",
+      "figi": "BBG000NN26P0",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "RTKM",
+      "name": "Ростелеком",
+      "figi": "BBG004S682Z6",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "PRMD",
+      "name": "Промомед",
+      "figi": "TCS30A108JF7",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "TGKN",
+      "name": "ТГК-14",
+      "figi": "BBG000RG4ZQ4",
+      "lot_size": 100000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "TRNFP",
+      "name": "Транснефть - привилегированные акции",
+      "figi": "BBG00475KHX6",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "DOMRF",
+      "name": "ДОМ.РФ",
+      "figi": "TCS00A0ZZFU5",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "KRSB",
+      "name": "Красноярскэнергосбыт",
+      "figi": "BBG000VPC602",
+      "lot_size": 100,
+      "evening_flag": false
+    },
+    {
+      "ticker": "JNOSP",
+      "name": "Славнефть ЯНОС - привилегированные акции",
+      "figi": "BBG000CVM887",
+      "lot_size": 100,
+      "evening_flag": false
+    },
+    {
+      "ticker": "TNSE",
+      "name": "ТНС энерго",
+      "figi": "BBG009CWKVN0",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "ZVEZ",
+      "name": "ЗВЕЗДА",
+      "figi": "TCS009091300",
+      "lot_size": 1000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "NAUK",
+      "name": "НПО Наука",
+      "figi": "BBG002BLR408",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "MAGE",
+      "name": "Магаданэнерго",
+      "figi": "BBG0018X73Z4",
+      "lot_size": 100,
+      "evening_flag": false
+    },
+    {
+      "ticker": "GEMA",
+      "name": "Гемабанк",
+      "figi": "BBG00PT8QHK7",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "RAGR",
+      "name": "РусАгро",
+      "figi": "TCS90A0JQUZ6",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "SVETP",
+      "name": "Светофор Групп-ап",
+      "figi": "TCS00A1005A9",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "ASSB",
+      "name": "Астраханская энергосбытовая компания",
+      "figi": "BBG000FJ8645",
+      "lot_size": 1000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "LVHK",
+      "name": "Левенгук",
+      "figi": "BBG003NZBX32",
+      "lot_size": 100,
+      "evening_flag": false
+    },
+    {
+      "ticker": "GCHE",
+      "name": "Группа Черкизово",
+      "figi": "BBG000RTHVK7",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "UWGN",
+      "name": "ОВК",
+      "figi": "TCS90A0JVBT9",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "TASBP",
+      "name": "Тамбовская энергосбытовая компания - привилегированные акции",
+      "figi": "BBG000MD2WC0",
+      "lot_size": 10000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "SNGSP",
+      "name": "Сургутнефтегаз - привилегированные акции",
+      "figi": "BBG004S681M2",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "VJGZ",
+      "name": "Варьеганнефтегаз",
+      "figi": "BBG002B9PYV7",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "BRZL",
+      "name": "Бурятзолото",
+      "figi": "BBG002B24058",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "FIXR",
+      "name": "Фикс Прайс",
+      "figi": "TCS40A10B5G8",
+      "lot_size": 1000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "NKNC",
+      "name": "Нижнекамскнефтехим",
+      "figi": "BBG000GQSRR5",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "VRSB",
+      "name": "ТНС энерго Воронеж",
+      "figi": "BBG000BX7DH0",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "RDRB",
+      "name": "РосДорБанк",
+      "figi": "BBG0078NQQ09",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "MRSB",
+      "name": "Мордовская энергосбытовая компания",
+      "figi": "BBG000MFYK81",
+      "lot_size": 10000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "MBNK",
+      "name": "МТС-Банк",
+      "figi": "TCS00A0JRH43",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "MOEX",
+      "name": "Московская Биржа",
+      "figi": "BBG004730JJ5",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "NFAZ",
+      "name": "НЕФАЗ",
+      "figi": "BBG00226CJM0",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "SLEN",
+      "name": "Сахалинэнерго",
+      "figi": "BBG00FX0RGJ4",
+      "lot_size": 100,
+      "evening_flag": false
+    },
+    {
+      "ticker": "VRSBP",
+      "name": "ТНС энерго Воронеж - привилегированные акции",
+      "figi": "BBG000JXYY95",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "KAZTP",
+      "name": "КуйбышевАзот - Акции привилегированные",
+      "figi": "BBG002B9T6Y1",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "URKZ",
+      "name": "Уралкуз",
+      "figi": "BBG002Z691S1",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "STSBP",
+      "name": "Ставропольэнергосбыт - привилегированные акции",
+      "figi": "BBG000VDT2X4",
+      "lot_size": 1000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "SNGS",
+      "name": "Сургутнефтегаз",
+      "figi": "BBG0047315D0",
+      "lot_size": 100,
+      "evening_flag": false
+    },
+    {
+      "ticker": "TGKBP",
+      "name": "ТГК-2 - акции привилегированные",
+      "figi": "BBG000Q7GJ60",
+      "lot_size": 100000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "PIKK",
+      "name": "ПИК-Специализированный застройщик",
+      "figi": "BBG004S68BH6",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "ROSN",
+      "name": "Роснефть",
+      "figi": "BBG004731354",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "EUTR",
+      "name": "ЕвроТранс",
+      "figi": "TCS00A1002V2",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "MRKU",
+      "name": "Россети Урал",
+      "figi": "BBG000VKG4R5",
+      "lot_size": 10000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "ENPG",
+      "name": "Эн+",
+      "figi": "BBG000RMWQD4",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "T",
+      "name": "Т-Технологии",
+      "figi": "TCS80A107UL4",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "MRKV",
+      "name": "Россети Волга",
+      "figi": "BBG000PKWCQ7",
+      "lot_size": 10000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "CNTL",
+      "name": "Центральный Телеграф",
+      "figi": "BBG000BBV4M5",
+      "lot_size": 100,
+      "evening_flag": false
+    },
+    {
+      "ticker": "VSEH",
+      "name": "ВИ.РУ",
+      "figi": "TCS10A108K09",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "SVAV",
+      "name": "СОЛЛЕРС",
+      "figi": "BBG004S68JR8",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "MRKK",
+      "name": "МРСК Северного Кавказа",
+      "figi": "BBG000V95X70",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "KRKOP",
+      "name": "Красный котельщик-ап-О",
+      "figi": "TCS009098131",
+      "lot_size": 100,
+      "evening_flag": false
+    },
+    {
+      "ticker": "KMAZ",
+      "name": "КАМАЗ",
+      "figi": "BBG000LNHHJ9",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "KUZB",
+      "name": "Кузнецкий Банк",
+      "figi": "BBG003C53JK1",
+      "lot_size": 10000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "KZOS",
+      "name": "Казаньоргсинтез",
+      "figi": "BBG0029SFXB3",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "ELFV",
+      "name": "ЭЛ5-Энерго",
+      "figi": "BBG000F6YPH8",
+      "lot_size": 1000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "OMZZP",
+      "name": "ОМЗ (Группа Уралмаш-Ижора) - привилегированные акции",
+      "figi": "BBG000CV9JM2",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "HEAD",
+      "name": "Хэдхантер",
+      "figi": "TCS20A107662",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "ETLN",
+      "name": "Эталон Груп",
+      "figi": "TCS50A10C1L6",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "SMLT",
+      "name": "ГК Самолет",
+      "figi": "BBG00F6NKQX3",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "RGSS",
+      "name": "Росгосстрах",
+      "figi": "BBG005S5WCS4",
+      "lot_size": 1000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "SBER",
+      "name": "Сбербанк",
+      "figi": "BBG004730N88",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "YRSBP",
+      "name": "ТНС энерго Ярославль - привилегированные акции",
+      "figi": "BBG000DG5L16",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "GECO",
+      "name": "Генетико",
+      "figi": "TCS00A105BN4",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "EELT",
+      "name": "Европейская Электротехника",
+      "figi": "BBG001V474L5",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "GAZP",
+      "name": "Газпром",
+      "figi": "BBG004730RP0",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "BSPB",
+      "name": "Банк Санкт-Петербург",
+      "figi": "BBG000QJW156",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "LSNG",
+      "name": "Россети Ленэнерго",
+      "figi": "BBG000NLC9Z6",
+      "lot_size": 100,
+      "evening_flag": false
+    },
+    {
+      "ticker": "RENI",
+      "name": "Ренессанс Страхование",
+      "figi": "BBG00QKJSX05",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "SVET",
+      "name": "Светофор Групп",
+      "figi": "BBG00M8JQW11",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "VSYDP",
+      "name": "ВыбСудЗ ап",
+      "figi": "TCS006334380",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "POSI",
+      "name": "Группа Позитив",
+      "figi": "TCS00A103X66",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "KROT",
+      "name": "Красный Октябрь",
+      "figi": "BBG000NLB2G3",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "SIBN",
+      "name": "Газпром нефть",
+      "figi": "BBG004S684M6",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "KLSB",
+      "name": "Калужская сбытовая компания",
+      "figi": "BBG000DBD6F6",
+      "lot_size": 100,
+      "evening_flag": false
+    },
+    {
+      "ticker": "CHMK",
+      "name": "ЧМК",
+      "figi": "BBG000RP8V70",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "MRKZ",
+      "name": "Россети Северо-Запад",
+      "figi": "BBG000TJ6F42",
+      "lot_size": 10000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "APTK",
+      "name": "Аптечная сеть 36,6",
+      "figi": "BBG000K3STR7",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "HYDR",
+      "name": "РусГидро",
+      "figi": "BBG00475K2X9",
+      "lot_size": 1000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "STSB",
+      "name": "Ставропольэнергосбыт",
+      "figi": "BBG000VDT0D0",
+      "lot_size": 1000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "NKSH",
+      "name": "Нижнекамскшина",
+      "figi": "BBG002B9P9K4",
+      "lot_size": 100,
+      "evening_flag": false
+    },
+    {
+      "ticker": "SFIN",
+      "name": "ЭсЭфАй",
+      "figi": "BBG003LYCMB1",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "RASP",
+      "name": "Распадская",
+      "figi": "BBG004S68696",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "BAZA",
+      "name": "ГК БАЗИС",
+      "figi": "TCS00A10CTQ0",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "CHKZ",
+      "name": "Челябинский кузнечно-прессовый завод",
+      "figi": "BBG000VQM8Q7",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "KFBA",
+      "name": "ИНГРАД",
+      "figi": "TCS10A0DJ9B4",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "GMKN",
+      "name": "Норильский никель",
+      "figi": "BBG004731489",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "UPRO",
+      "name": "Юнипро",
+      "figi": "BBG004S686W0",
+      "lot_size": 1000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "APRI",
+      "name": "АПРИ",
+      "figi": "TCS00A108LJ5",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "MSNG",
+      "name": "Мосэнерго",
+      "figi": "BBG004S687W8",
+      "lot_size": 1000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "AFKS",
+      "name": "АФК Система",
+      "figi": "BBG004S68614",
+      "lot_size": 100,
+      "evening_flag": false
+    },
+    {
+      "ticker": "RTSBP",
+      "name": "ТНС энерго Ростов-на-Дону - привилегированные акции",
+      "figi": "BBG000GVFKL9",
+      "lot_size": 1000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "PLZL",
+      "name": "Полюс",
+      "figi": "BBG000R607Y3",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "RTSB",
+      "name": "ТНС энерго Ростов-на-Дону",
+      "figi": "BBG000GQSRP7",
+      "lot_size": 1000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "LEAS",
+      "name": "Европлан",
+      "figi": "TCS00A0ZZFS9",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "UTAR",
+      "name": "Utair",
+      "figi": "BBG000BDMZ51",
+      "lot_size": 100,
+      "evening_flag": false
+    },
+    {
+      "ticker": "AVAN",
+      "name": "Авангард Банк",
+      "figi": "BBG000BTX3H2",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "TUZA",
+      "name": "Туймазинский завод автобетоновозов",
+      "figi": "BBG000R4K9Y2",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "CNTLP",
+      "name": "Центральный Телеграф - акции привилегированные",
+      "figi": "BBG0027F0Y27",
+      "lot_size": 100,
+      "evening_flag": false
+    },
+    {
+      "ticker": "OZON",
+      "name": "Озон",
+      "figi": "TCS80A10CW95",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "LIFE",
+      "name": "Фармсинтез",
+      "figi": "TCS10A0JR514",
+      "lot_size": 100,
+      "evening_flag": false
+    },
+    {
+      "ticker": "DATA",
+      "name": "Группа Аренадата",
+      "figi": "TCS00A108ZR8",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "IRKT",
+      "name": "Яковлев",
+      "figi": "BBG000FWGSZ5",
+      "lot_size": 100,
+      "evening_flag": false
+    },
+    {
+      "ticker": "ROST",
+      "name": "Росинтер Ресторантс Холдинг",
+      "figi": "TCS00A0JP922",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "TTLK",
+      "name": "Таттелеком",
+      "figi": "BBG000RJL816",
+      "lot_size": 1000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "NNSB",
+      "name": "ТНС энерго Нижний Новгород",
+      "figi": "BBG000J1TPS9",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "SVCB",
+      "name": "Совкомбанк",
+      "figi": "TCS00A0ZZAC4",
+      "lot_size": 100,
+      "evening_flag": false
+    },
+    {
+      "ticker": "SARE",
+      "name": "Саратовэнерго",
+      "figi": "BBG000CV7ZG5",
+      "lot_size": 10000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "GEMC",
+      "name": "ЮМГ",
+      "figi": "TCS00A107JE2",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "PHOR",
+      "name": "ФосАгро",
+      "figi": "BBG004S689R0",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "HNFG",
+      "name": "HENDERSON",
+      "figi": "TCS00A106XF2",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "YRSB",
+      "name": "ТНС энерго Ярославль",
+      "figi": "BBG000DG57V4",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "TATNP",
+      "name": "Татнефть - привилегированные акции",
+      "figi": "BBG004S68829",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "KROTP",
+      "name": "Красный Октябрь - привилегированные акции",
+      "figi": "BBG000NLB601",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "MAGN",
+      "name": "Магнитогорский металлургический комбинат",
+      "figi": "BBG004S68507",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "VTBR",
+      "name": "Банк ВТБ",
+      "figi": "BBG004730ZJ9",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "WTCM",
+      "name": "Центр международной торговли",
+      "figi": "BBG000TG6T57",
+      "lot_size": 100,
+      "evening_flag": false
+    },
+    {
+      "ticker": "BANEP",
+      "name": "Башнефть - привилегированные акции",
+      "figi": "BBG004S686N0",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "OKEY",
+      "name": "O'Key Group SA",
+      "figi": "BBG00172J7S9",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "MRKP",
+      "name": "Россети Центр и Приволжье",
+      "figi": "BBG000VG1034",
+      "lot_size": 10000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "FLOT",
+      "name": "Совкомфлот",
+      "figi": "BBG000R04X57",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "KCHE",
+      "name": "Камчатскэнерго",
+      "figi": "BBG000P69JH9",
+      "lot_size": 10000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "UKUZ",
+      "name": "Южный Кузбасс",
+      "figi": "BBG000RK0SD9",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "ABIO",
+      "name": "Артген",
+      "figi": "TCS10A0JNAB6",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "DVEC",
+      "name": "ДЭК",
+      "figi": "BBG000V07CB8",
+      "lot_size": 1000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "YKENP",
+      "name": "Якутскэнерго - привилегированные акции",
+      "figi": "BBG000PQYM17",
+      "lot_size": 10000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "SAREP",
+      "name": "Саратовэнерго - привилегированные акции",
+      "figi": "BBG000CV8026",
+      "lot_size": 10000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "ZAYM",
+      "name": "Займер",
+      "figi": "TCS00A107RM8",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "MTSS",
+      "name": "МТС",
+      "figi": "BBG004S681W1",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "OZPH",
+      "name": "Озон Фармацевтика",
+      "figi": "TCS00A109B25",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "FEES",
+      "name": "ФСК Россети",
+      "figi": "BBG00475JZZ6",
+      "lot_size": 10000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "KOGK",
+      "name": "Коршуновский ГОК",
+      "figi": "BBG000R41LN8",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "PMSB",
+      "name": "Пермэнергосбыт",
+      "figi": "BBG000MZL0Y6",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "ARSA",
+      "name": "Арсагера",
+      "figi": "BBG000VBMPW5",
+      "lot_size": 100,
+      "evening_flag": false
+    },
+    {
+      "ticker": "GLRX",
+      "name": "Глоракс",
+      "figi": "TCS00A10CRQ4",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "RBCM",
+      "name": "РБК",
+      "figi": "TCS10A0JR6A6",
+      "lot_size": 100,
+      "evening_flag": false
+    },
+    {
+      "ticker": "VJGZP",
+      "name": "Варьеганнефтегаз - привилегированные акции",
+      "figi": "BBG002B9WQ73",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "MSRS",
+      "name": "Россети Московский регион",
+      "figi": "BBG004S687G6",
+      "lot_size": 1000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "IRAO",
+      "name": "Интер РАО",
+      "figi": "BBG004S68473",
+      "lot_size": 100,
+      "evening_flag": false
+    },
+    {
+      "ticker": "NSVZ",
+      "name": "Наука-Связь",
+      "figi": "BBG002BCQK67",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "BLNG",
+      "name": "Белон",
+      "figi": "TCS20A0J2QG8",
+      "lot_size": 100,
+      "evening_flag": false
+    },
+    {
+      "ticker": "DZRD",
+      "name": "Донской завод радиодеталей",
+      "figi": "BBG001CPLYK8",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "X5",
+      "name": "Корпоративный Центр Икс 5",
+      "figi": "TCS03A108X38",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "NVTK",
+      "name": "НОВАТЭК",
+      "figi": "BBG00475KKY8",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "UNKL",
+      "name": "ЮУНК",
+      "figi": "BBG002YFXL29",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "AQUA",
+      "name": "ИНАРКТИКА",
+      "figi": "BBG000W325F7",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "KRKN",
+      "name": "Саратовский нефтеперерабатывающий завод",
+      "figi": "BBG002B2J6C1",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "ROLO",
+      "name": "Русолово",
+      "figi": "BBG004Z2RGW8",
+      "lot_size": 1000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "OGKB",
+      "name": "Вторая генерирующая компания оптового рынка электроэнергии",
+      "figi": "BBG000RK52V1",
+      "lot_size": 1000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "MGTS",
+      "name": "МГТС",
+      "figi": "BBG000NT5184",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "LMBZ",
+      "name": "Ламбумиз",
+      "figi": "TCS00A108ZX6",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "KRSBP",
+      "name": "Красноярскэнергосбыт - привилегированные акции",
+      "figi": "BBG000VPC6Y5",
+      "lot_size": 100,
+      "evening_flag": false
+    },
+    {
+      "ticker": "CBOM",
+      "name": "МКБ",
+      "figi": "BBG009GSYN76",
+      "lot_size": 100,
+      "evening_flag": false
+    },
+    {
+      "ticker": "ABRD",
+      "name": "АбрауДюрсо",
+      "figi": "BBG002W2FT69",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "TRMK",
+      "name": "Трубная Металлургическая Компания",
+      "figi": "BBG004TC84Z8",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "SOFL",
+      "name": "Софтлайн",
+      "figi": "TCS00A0ZZBC2",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "KRKNP",
+      "name": "Саратовский НПЗ - акции привилегированные",
+      "figi": "BBG002B2J5X0",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "CHMF",
+      "name": "Северсталь",
+      "figi": "BBG00475K6C3",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "SAGO",
+      "name": "Самараэнерго",
+      "figi": "BBG000NLDS29",
+      "lot_size": 1000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "NKNCP",
+      "name": "Нижнекамскнефтехим (привилегированные)",
+      "figi": "BBG000GQSVC2",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "EVRZ",
+      "name": "Акции обыкновенные ЕВРАЗ НТМК",
+      "figi": "TCS509084438",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "LSRG",
+      "name": "Группа ЛСР",
+      "figi": "BBG004S68C39",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "MISB",
+      "name": "ТНС энерго Марий Эл",
+      "figi": "BBG000DD65R9",
+      "lot_size": 100,
+      "evening_flag": false
+    },
+    {
+      "ticker": "GAZAP",
+      "name": "ГАЗ ап",
+      "figi": "TCS00A0ZYHF5",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "RTKMP",
+      "name": "Ростелеком - Привилегированные акции",
+      "figi": "BBG004S685M3",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "TORS",
+      "name": "Томская распределительная компания",
+      "figi": "BBG000MDCJV7",
+      "lot_size": 10000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "MGTSP",
+      "name": "МГТС - акции привилегированные",
+      "figi": "BBG000PZ0833",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "KLVZ",
+      "name": "Кристалл",
+      "figi": "TCS00A107KX0",
+      "lot_size": 100,
+      "evening_flag": false
+    },
+    {
+      "ticker": "IGSTP",
+      "name": "Ижсталь - привилегированные акции",
+      "figi": "BBG002B2JCL8",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "IGST",
+      "name": "Ижсталь",
+      "figi": "BBG002B2JF59",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "VEON-RX",
+      "name": "VEON",
+      "figi": "BBG00R4Z2NT4",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "SAGOP",
+      "name": "Самараэнерго - привилегированные акции",
+      "figi": "BBG000NLDYT7",
+      "lot_size": 1000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "YDEX",
+      "name": "Яндекс",
+      "figi": "TCS00A107T19",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "VSYD",
+      "name": "ВыбСудЗ",
+      "figi": "TCS006334372",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "BANE",
+      "name": "Башнефть",
+      "figi": "BBG004S68758",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "AFLT",
+      "name": "Аэрофлот",
+      "figi": "BBG004S683W7",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "MISBP",
+      "name": "ТНС энерго Марий Эл - привилегированные акции",
+      "figi": "BBG000DD66T5",
+      "lot_size": 100,
+      "evening_flag": false
+    },
+    {
+      "ticker": "MVID",
+      "name": "М.Видео",
+      "figi": "BBG004S68CP5",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "WTCMP",
+      "name": "Центр международной торговли - привилегированные акции",
+      "figi": "BBG000TG6VR8",
+      "lot_size": 100,
+      "evening_flag": false
+    },
+    {
+      "ticker": "MFGSP",
+      "name": "Славнефть-Мегионнефтегаз - привилегированные акции",
+      "figi": "BBG000NLL888",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "PAZA",
+      "name": "Павловский автобус",
+      "figi": "TCS209083240",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "YKEN",
+      "name": "Якутскэнерго",
+      "figi": "BBG000HJXDM0",
+      "lot_size": 10000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "PMSBP",
+      "name": "Пермэнергосбыт - акции привилегированные",
+      "figi": "BBG000MZL2S9",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "MSTT",
+      "name": "Мостотрест",
+      "figi": "BBG004S68DD6",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "USBN",
+      "name": "Банк УРАЛСИБ",
+      "figi": "BBG000BY39G2",
+      "lot_size": 10000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "MTLR",
+      "name": "Мечел",
+      "figi": "BBG004S68598",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "IVAT",
+      "name": "IVA Technologies",
+      "figi": "TCS00A108GD8",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "AKRN",
+      "name": "Акрон",
+      "figi": "BBG004S688G4",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "MDMG",
+      "name": "Мать и дитя",
+      "figi": "TCS00Y3XYV94",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "SBERP",
+      "name": "Сбербанк - привилегированные акции",
+      "figi": "BBG0047315Y7",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "LENT",
+      "name": "Лента",
+      "figi": "BBG0063FKTD9",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "ASTR",
+      "name": "Группа Астра",
+      "figi": "RU000A106T36",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "RKKE",
+      "name": "РКК Энергия им.С.П.Королева",
+      "figi": "BBG000LWNRP3",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "MRKC",
+      "name": "Россети Центр",
+      "figi": "BBG000VH7TZ8",
+      "lot_size": 1000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "KAZT",
+      "name": "КуйбышевАзот",
+      "figi": "BBG002B9MYC1",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "YAKG",
+      "name": "ЯТЭК",
+      "figi": "BBG002B298N6",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "TGKB",
+      "name": "ТГК-2",
+      "figi": "BBG000Q7GG57",
+      "lot_size": 1000000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "RNFT",
+      "name": "РуссНефть",
+      "figi": "BBG00F9XX7H4",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "PRMB",
+      "name": "Приморье Банк",
+      "figi": "BBG001P1VKH0",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "GTRK",
+      "name": "ГТМ",
+      "figi": "TCS03A0ZYD22",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "NLMK",
+      "name": "НЛМК",
+      "figi": "BBG004S681B4",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "BELU",
+      "name": "Novabev Group",
+      "figi": "BBG000TY1CD1",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "FESH",
+      "name": "ДВМП",
+      "figi": "BBG000QF1Q17",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "RTGZ",
+      "name": "Ростовоблгаз",
+      "figi": "BBG003M5Q5B5",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "VGSBP",
+      "name": "Волгоградэнергосбыт - привилегированные акции",
+      "figi": "BBG000FJ6S03",
+      "lot_size": 1000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "BSPBP",
+      "name": "Банк Санкт-Петербург",
+      "figi": "BBG00Z197548",
+      "lot_size": 100,
+      "evening_flag": false
+    },
+    {
+      "ticker": "SGZH",
+      "name": "Сегежа",
+      "figi": "BBG0100R9963",
+      "lot_size": 100,
+      "evening_flag": false
+    },
+    {
+      "ticker": "LSNGP",
+      "name": "Россети Ленэнерго - акции привилегированные",
+      "figi": "BBG000NLCCM3",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "JNOS",
+      "name": "Славнефть ЯНОС",
+      "figi": "BBG000CVM618",
+      "lot_size": 100,
+      "evening_flag": false
+    },
+    {
+      "ticker": "MRKS",
+      "name": "Россети Сибирь",
+      "figi": "BBG000VJMH65",
+      "lot_size": 1000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "LKOH",
+      "name": "ЛУКОЙЛ",
+      "figi": "BBG004731032",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "DELI",
+      "name": "Делимобиль",
+      "figi": "TCS00A107J11",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "MGKL",
+      "name": "МГКЛ",
+      "figi": "TCS00A0JVJQ8",
+      "lot_size": 100,
+      "evening_flag": false
+    },
+    {
+      "ticker": "CHGZ",
+      "name": "РН-Западная Сибирь",
+      "figi": "BBG000NLLWQ5",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "INCB",
+      "name": "Инкаб Холдинг",
+      "figi": "TCS00A10CL72",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "MAGEP",
+      "name": "Магаданэнерго - привилегированные акции",
+      "figi": "BBG0018X75N2",
+      "lot_size": 100,
+      "evening_flag": false
+    },
+    {
+      "ticker": "NMTP",
+      "name": "НМТП",
+      "figi": "BBG004S68BR5",
+      "lot_size": 100,
+      "evening_flag": false
+    },
+    {
+      "ticker": "TGKA",
+      "name": "ТГК-1",
+      "figi": "BBG000QFH687",
+      "lot_size": 100000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "MTLRP",
+      "name": "Мечел - Привилегированные акции",
+      "figi": "BBG004S68FR6",
+      "lot_size": 10,
+      "evening_flag": false
+    },
+    {
+      "ticker": "NNSBP",
+      "name": "ТНС энерго Нижний Новгород - привилегированные акции",
+      "figi": "BBG000J1Z285",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "TORSP",
+      "name": "Томская распределительная компания - привилегированные акции",
+      "figi": "BBG000MDCP25",
+      "lot_size": 10000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "BTBR",
+      "name": "В2В-РТС",
+      "figi": "TCS00A104U43",
+      "lot_size": 1,
+      "evening_flag": false
+    },
+    {
+      "ticker": "LPSB",
+      "name": "Липецкая энергосбытовая компания",
+      "figi": "BBG000DD0BC8",
+      "lot_size": 100,
+      "evening_flag": false
+    },
+    {
+      "ticker": "MRKY",
+      "name": "Россети Юг",
+      "figi": "BBG000C7P5M7",
+      "lot_size": 10000,
+      "evening_flag": false
+    },
+    {
+      "ticker": "GAZA",
+      "name": "ГАЗ - обыкновенные акции",
+      "figi": "TCS109034268",
+      "lot_size": 10,
+      "evening_flag": false
+    }
+  ]
+}
